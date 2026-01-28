@@ -1,10 +1,10 @@
-# 🌍 Trallo: Master Your Study Abroad Finances
+# 🌍 Touchdown: Master Your Study Abroad Finances
 
 [![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Status: Concept](https://img.shields.io/badge/Status-In%20Development-orange)](#-roadmap)
 
-> **"Financial Transition Anxiety" is real.** Trallo is the gamified budgeting companion that turns the stress of studying abroad into a journey of mastery—starting before you even leave the tarmac.
+> **"Financial Transition Anxiety" is real.** Touchdown is the gamified budgeting companion that turns the stress of studying abroad into a journey of mastery—starting before you even leave the tarmac.
 
 ---
 
@@ -17,7 +17,7 @@ First-time independent travelers face a steep learning curve:
 - **Cultural Blind Spots:** Missing the "unwritten rules" of local spending (like Hong Kong’s Octopus card or European tipping).
 
 ## 🚀 The Solution: The Journey Metaphor
-Trallo isn't just a tracker; it's a **level-up system**. The UI evolves as you move through your study abroad timeline:
+Touchdown isn't just a tracker; it's a **level-up system**. The UI evolves as you move through your study abroad timeline:
 
 1.  **Phase 1: Pre-Departure Preparation (T-Minus 30 Days)**
     The app looks like a training camp. You earn XP by completing "Pre-Flight Academy" modules, setting your budget, and mastering currency math.
@@ -45,12 +45,12 @@ Turning the "chore" of logging into a game.
 - **Quest Badges:** Unlock badges like *“Budget Sentinel”* (stayed under budget for 7 days) or *“Local Commuter”* (successfully navigated public transit).
 
 ### 📸 Snapshot Entry
-AI-driven receipt scanning designed for foreign languages. Just take a photo, and Trallo extracts the price and category, even if you can’t read the language on the slip yet.
+AI-driven receipt scanning designed for foreign languages. Just take a photo, and Touchdown extracts the price and category, even if you can’t read the language on the slip yet.
 
 ---
 
 ## 🛠 Tech Stack
-Trallo is built with a modern, scalable stack to ensure a seamless experience across all devices.
+Touchdown is built with a modern, scalable stack to ensure a seamless experience across all devices.
 
 - **Frontend:** [Flutter](https://flutter.dev/) (Single codebase for Web, iOS, and Android)
 - **Backend:** [Firebase](https://firebase.google.com/)
@@ -62,7 +62,7 @@ Trallo is built with a modern, scalable stack to ensure a seamless experience ac
 ---
 
 ## 🎓 Educational Impact
-Trallo is more than an app; it’s a **financial literacy tool**. By bridging the gap between "US spending habits" and "Global living," we empower students to:
+Touchdown is more than an app; it’s a **financial literacy tool**. By bridging the gap between "US spending habits" and "Global living," we empower students to:
 - Build confidence in international banking.
 - Develop a healthy relationship with money in a high-stress environment.
 - Graduate from their study abroad program with better financial habits than when they left.
@@ -90,4 +90,4 @@ We are currently in private development. Stay tuned for open-source contribution
 
 ---
 
-*Trallo — Travel, Track, Triumph.*
+*Touchdown — Travel, Track, Triumph.*
